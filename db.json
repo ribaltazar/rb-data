@@ -1,0 +1,25 @@
+{
+  "projects": [
+    {
+      "title": "About Me",
+      "image": "images/about.jpg",
+      "alt": "Portrait of Richard Baltazar",
+      "description": "A Computer Science major at UC San Diego with a passion for analyzing patterns and exploring tech.",
+      "link": "about.html"
+    },
+    {
+      "title": "Technical Skills",
+      "image": "images/skills.jpg",
+      "alt": "Skills graphic",
+      "description": "Python, JavaScript, HTML, CSS, SQL, Excel, data analysis, VS Code, Figma, Photoshop.",
+      "link": "skill.html"
+    },
+    {
+      "title": "Intern Experience",
+      "image": "images/sdsc.jpg",
+      "alt": "SDSC Logo",
+      "description": "Software Engineer & Business Development Analyst Intern at SDSC.",
+      "link": "about.html"
+    }
+  ]
+}
